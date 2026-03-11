@@ -7,10 +7,12 @@
     "dev": "vite",
     "server": "node server/index.js",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "server:prod": "node server/index.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
     "express": "^5.2.1",
     "socket.io": "^4.8.1",
     "socket.io-client": "^4.8.1",
